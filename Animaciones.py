@@ -7,6 +7,17 @@ class demo(Scene):
             self.play(Write(t))
             self.wait(3)
             
+            
+class PruebaTexto(Scene):
+    def construct(self):
+        texto = Text("Prueba De Texto")
+        self.play(FadeIn(texto)) # efecto de entrada del texto
+        self.wait(4)
+        self.play(FadeOut(texto)) # efecto de salida del texto
+        self.wait(4)
+        self.play(Write(texto)) # efecto de salida del texto escrito con write
+        self.wait(4)
+            
 
 class TeoremaPitagoras(Scene):
     def construct(self):
@@ -24,6 +35,23 @@ class TeoremaPitagoras(Scene):
         # Tiempo de espera para que se vea la animacion
         self.wait(3)
 
-class leccion1(Scene):
+class FigurasBasicas(Scene):
     def construct(self):
+        #Figuras
+        # Un cuadrado tiene dos lados
+        cuadrado = Square(color = YELLOW)
+        # Un Circulo tiene un radio de 1
+        circulo = Circle(color = BLUE)
         
+        # Movimiento
+        cuadrado.shift(LEFT * 2) #  dos posiciones a la izquierda 
+        circulo.shift(RIGHT * 2) # dos posiciones a la derecha
+        
+        #plane = Axes()
+        
+        #Animacion
+        #self.play(Create(plane)) # animacion de creacion del plano cartesiano
+        #self.wait(1)
+        
+        self.play(Create(cuadrado), Create(circulo))
+        self.wait(2)

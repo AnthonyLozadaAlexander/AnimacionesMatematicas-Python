@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/USUARIO/OneDrive/Documentos/manimations/media/videos/Animaciones/1080p60/partial_movie_files/PruebaTexto/2257293077_2282938707_223132457.mp4'
+file 'file:C:/Users/USUARIO/OneDrive/Documentos/manimations/media/videos/Animaciones/1080p60/partial_movie_files/PruebaTexto/2135761390_2364698678_3276076374.mp4'
+file 'file:C:/Users/USUARIO/OneDrive/Documentos/manimations/media/videos/Animaciones/1080p60/partial_movie_files/PruebaTexto/2135761390_1922384140_1221901134.mp4'
+file 'file:C:/Users/USUARIO/OneDrive/Documentos/manimations/media/videos/Animaciones/1080p60/partial_movie_files/PruebaTexto/2135761390_2364698678_210259938.mp4'
+file 'file:C:/Users/USUARIO/OneDrive/Documentos/manimations/media/videos/Animaciones/1080p60/partial_movie_files/PruebaTexto/2135761390_4205020426_691969773.mp4'
+file 'file:C:/Users/USUARIO/OneDrive/Documentos/manimations/media/videos/Animaciones/1080p60/partial_movie_files/PruebaTexto/2135761390_2364698678_3085853507.mp4'
