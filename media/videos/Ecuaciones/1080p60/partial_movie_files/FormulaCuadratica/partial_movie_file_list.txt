@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/USUARIO/OneDrive/Documentos/manimations/media/videos/Ecuaciones/1080p60/partial_movie_files/FormulaCuadratica/3544663784_1994907918_223132457.mp4'
+file 'file:C:/Users/USUARIO/OneDrive/Documentos/manimations/media/videos/Ecuaciones/1080p60/partial_movie_files/FormulaCuadratica/260329756_3563272641_1926117766.mp4'
+file 'file:C:/Users/USUARIO/OneDrive/Documentos/manimations/media/videos/Ecuaciones/1080p60/partial_movie_files/FormulaCuadratica/260329756_2872842549_3808885606.mp4'
