@@ -28,9 +28,9 @@ class FuncionLineal(Scene):
         
         equation = MathTex( 
             rf"y = {m}x + {b}",
-            rf"\text{{donde }} m = {m} \text{{ y }} b = {b}",
-            r"\text{Raíz } = \frac{-b}{m}",
-            rf"\text{{Raíz }} = -\frac{{{b}}}{{{m}}} = {raiz}",
+            rf"\text{{ donde }} m = {m} \text{{ y }} b = {b}",
+            r"\text{ Raiz } = \frac{-b}{m}",
+            rf"\text{{ Raiz }} = -\frac{{{b}}}{{{m}}} = { raiz }",
             font_size=35,
         ).arrange(DOWN, buff=0.2)
         
