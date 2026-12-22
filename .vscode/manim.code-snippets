@@ -1,0 +1,201 @@
+{
+    "Manim: Escena 2D completa": {
+        "scope": "python",
+        "prefix": "mscene",
+        "body": [
+            "from manim import *",
+            "",
+            "",
+            "class ${1:MiEscena}(Scene):",
+            "    def construct(self) -> None:",
+            "        ${0:pass}",
+            "        self.wait(${2:2})"
+        ],
+        "description": "Crea una escena 2D de Manim CE con importación incluida"
+    },
+    "Manim: Nueva clase Scene": {
+        "scope": "python",
+        "prefix": "mclass",
+        "body": [
+            "class ${1:MiEscena}(Scene):",
+            "    def construct(self) -> None:",
+            "        ${0:pass}",
+            "        self.wait(${2:2})"
+        ],
+        "description": "Agrega una nueva clase Scene en un archivo existente"
+    },
+    "Manim: Escena 3D": {
+        "scope": "python",
+        "prefix": "mscene3d",
+        "body": [
+            "from manim import *",
+            "",
+            "",
+            "class ${1:MiEscena3D}(ThreeDScene):",
+            "    def construct(self) -> None:",
+            "        ejes = ThreeDAxes()",
+            "        self.set_camera_orientation(phi=${2:70} * DEGREES, theta=${3:-45} * DEGREES)",
+            "        self.add(ejes)",
+            "        ${0:pass}",
+            "        self.wait(${4:2})"
+        ],
+        "description": "Crea una escena 3D de Manim CE con cámara configurada"
+    },
+    "Manim: MovingCameraScene": {
+        "scope": "python",
+        "prefix": "mmoving",
+        "body": [
+            "class ${1:EscenaCamara}(MovingCameraScene):",
+            "    def construct(self) -> None:",
+            "        ${0:pass}",
+            "        self.play(self.camera.frame.animate.scale(${2:0.5}).move_to(${3:ORIGIN}))",
+            "        self.wait(${4:2})"
+        ],
+        "description": "Crea una escena con cámara móvil (zoom y paneo)"
+    },
+    "Manim: Text": {
+        "scope": "python",
+        "prefix": "mtext",
+        "body": [
+            "${1:texto} = Text(\"${2:Hola Mundo}\", font_size=${3:48}, color=${4:WHITE})"
+        ],
+        "description": "Crea un objeto Text"
+    },
+    "Manim: MathTex": {
+        "scope": "python",
+        "prefix": "mtex",
+        "body": [
+            "${1:ecuacion} = MathTex(r\"${2:e^{i\\pi} + 1 = 0}\", font_size=${3:56}, color=${4:WHITE})"
+        ],
+        "description": "Crea una fórmula LaTeX con MathTex"
+    },
+    "Manim: MathTex por partes": {
+        "scope": "python",
+        "prefix": "mtexparts",
+        "body": [
+            "${1:ecuacion} = MathTex(",
+            "    r\"${2:a^2}\",",
+            "    r\"${3:+}\",",
+            "    r\"${4:b^2 = c^2}\",",
+            "    font_size=${5:56},",
+            ")"
+        ],
+        "description": "Crea un MathTex dividido en partes indexables"
+    },
+    "Manim: Brace con etiqueta": {
+        "scope": "python",
+        "prefix": "mbrace",
+        "body": [
+            "${1:llave} = Brace(${2:objeto}, direction=${3:DOWN}, color=${4:YELLOW})",
+            "${5:etiqueta} = ${1:llave}.get_tex(r\"${6:\\Delta}\").set_color(${4:YELLOW})"
+        ],
+        "description": "Crea una llave Brace y su etiqueta LaTeX"
+    },
+    "Manim: Axes + plot": {
+        "scope": "python",
+        "prefix": "maxes",
+        "body": [
+            "${1:plano} = Axes(",
+            "    x_range=[${2:-5}, ${3:5}, ${4:1}],",
+            "    y_range=[${5:-5}, ${6:5}, ${7:1}],",
+            "    axis_config={\"include_numbers\": True, \"font_size\": 24},",
+            ")",
+            "${8:grafica} = ${1:plano}.plot(lambda x: ${9:x**2}, color=${10:BLUE})"
+        ],
+        "description": "Crea ejes cartesianos Axes y grafica una función"
+    },
+    "Manim: Punto con etiqueta en Axes": {
+        "scope": "python",
+        "prefix": "mdot",
+        "body": [
+            "${1:punto} = Dot(${2:plano}.c2p(${3:0}, ${4:0}), radius=${5:0.1}, color=${6:RED})",
+            "${7:etiqueta} = MathTex(r\"(${3:0}, ${4:0})\", font_size=${8:32}).next_to(${1:punto}, ${9:UP})"
+        ],
+        "description": "Coloca un punto en coordenadas del plano con su etiqueta"
+    },
+    "Manim: VGroup": {
+        "scope": "python",
+        "prefix": "mgroup",
+        "body": [
+            "${1:grupo} = VGroup(${2:obj1}, ${3:obj2}).arrange(${4:DOWN}, buff=${5:0.3})"
+        ],
+        "description": "Agrupa y ordena Mobjects con VGroup"
+    },
+    "Manim: self.play": {
+        "scope": "python",
+        "prefix": "mplay",
+        "body": [
+            "self.play(${1:Create(obj)}, run_time=${2:1.5})"
+        ],
+        "description": "Reproduce una animación con self.play"
+    },
+    "Manim: Write": {
+        "scope": "python",
+        "prefix": "mwrite",
+        "body": [
+            "self.play(Write(${1:texto}), run_time=${2:1.5})"
+        ],
+        "description": "Anima texto o fórmula con Write"
+    },
+    "Manim: Create": {
+        "scope": "python",
+        "prefix": "mcreate",
+        "body": [
+            "self.play(Create(${1:figura}), run_time=${2:1.5})"
+        ],
+        "description": "Anima una figura o gráfica con Create"
+    },
+    "Manim: FadeIn": {
+        "scope": "python",
+        "prefix": "mfadein",
+        "body": [
+            "self.play(FadeIn(${1:obj}, shift=${2:UP}), run_time=${3:1})"
+        ],
+        "description": "Aparece un objeto con FadeIn"
+    },
+    "Manim: FadeOut": {
+        "scope": "python",
+        "prefix": "mfadeout",
+        "body": [
+            "self.play(FadeOut(${1:obj}), run_time=${2:1})"
+        ],
+        "description": "Desvanece un objeto con FadeOut"
+    },
+    "Manim: ReplacementTransform": {
+        "scope": "python",
+        "prefix": "mtrans",
+        "body": [
+            "self.play(ReplacementTransform(${1:origen}, ${2:destino}), run_time=${3:1.5})"
+        ],
+        "description": "Transforma un objeto en otro reemplazándolo en la escena"
+    },
+    "Manim: animate property": {
+        "scope": "python",
+        "prefix": "manim",
+        "body": [
+            "self.play(${1:obj}.animate.${2:shift(RIGHT * 2)}, run_time=${3:1.5})"
+        ],
+        "description": "Anima una propiedad usando .animate"
+    },
+    "Manim: ValueTracker + always_redraw": {
+        "scope": "python",
+        "prefix": "mtracker",
+        "body": [
+            "${1:t} = ValueTracker(${2:0})",
+            "${3:dinamico} = always_redraw(",
+            "    lambda: ${4:Dot(plano.c2p(t.get_value(), 0), color=RED)}",
+            ")",
+            "self.add(${3:dinamico})",
+            "self.play(${1:t}.animate.set_value(${5:3}), run_time=${6:2})"
+        ],
+        "description": "Crea un ValueTracker con un objeto actualizado dinámicamente"
+    },
+    "Manim: self.wait": {
+        "scope": "python",
+        "prefix": "mwait",
+        "body": [
+            "self.wait(${1:1})"
+        ],
+        "description": "Agrega una pausa con self.wait"
+    }
+}
